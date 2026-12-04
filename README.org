@@ -48,10 +48,14 @@ Refer to the [[https://kickingvegas.github.io/aqui/][Aquí User Guide]] for more
 
 If you enjoy using Aquí, please consider buying me a coffee to help support its development and maintenance.
 
-\\
-
 [[https://www.buymeacoffee.com/kickingvegas][http://yummymelon.com/devnull/theme/images/icons/buymecoffee.png]]
-  
+
+Please star and share this project to others as well. Thank you!
+
 * Acknowledgments
 
 Thanks to all the contributors to Core Location and Shortcuts on macOS, and to the GNU Emacs ecosystem from which Aquí builds from. This work would not be possible without your efforts.
+
+# Local Variables:
+# burnish-backend: html
+# End:
