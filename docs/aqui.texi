@@ -164,7 +164,7 @@ ip-api.com  (@code{:ip-api})
 
 @table @asis
 @item @code{aqui-map-provider}
-Select which map provider to use (Apple@comma{} Google).
+Select which map provider to use (Apple@comma{} Google@comma{} OpenStreetMap).
 
 @item @code{aqui-glyph}
 Aquí glyph to use when messaging location update.

@@ -84,7 +84,8 @@ initialize support for rendering SF Symbols."
 (defcustom aqui-map-provider :apple
   "Aquí map provider."
   :type '(choice (const :tag "Apple Maps" :apple)
-                 (const :tag "Google Maps" :google))
+                 (const :tag "Google Maps" :google)
+                 (const :tag "OpenStreetMap" :osm))
   :group 'aqui)
 
 (defun aqui-customize-group ()
@@ -114,6 +115,14 @@ initialize support for rendering SF Symbols."
        (list
         (list "api" 1)
         (list "query" (format "%f,%f" latitude longitude)))))
+
+     ((eq aqui-map-provider :osm)
+      (restlib-url-add-query-items
+       "https://www.openstreetmap.org/"
+       (list
+        (list "mlat" (format "%f" latitude))
+        (list "mlon" (format "%f" longitude)))))
+
      (t
       (restlib-url-add-query-items
        "https://www.google.com/maps/search/"

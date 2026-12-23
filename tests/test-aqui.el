@@ -57,6 +57,14 @@
          (control "https://www.google.com/maps/search/?api=1&query=3.300000,199.200000")
          (result (aqui-map-url-from-location lat lon)))
 
+    (should (string-equal control result)))
+
+  (let* ((lat 3.3)
+         (lon 199.2)
+         (aqui-map-provider :osm)
+         (control "https://www.openstreetmap.org/?mlat=3.300000&mlon=199.200000")
+         (result (aqui-map-url-from-location lat lon)))
+
     (should (string-equal control result))))
 
 
